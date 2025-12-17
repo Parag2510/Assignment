@@ -1,0 +1,240 @@
+:root{
+      --green:#2f4f46;
+      --beige:#f6efe8;
+      --dark:#1f1f1f;
+      --muted:#6e6e6e;
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box;}
+
+    body{
+      font-family:'Inter',sans-serif;
+      background:#fbf7f2;
+      color:var(--dark);
+    }
+
+    h1,h2,h3{
+      font-family:'Playfair Display',serif;
+    }
+
+    /* TOP STRIP */
+    .top-strip{
+      background:var(--green);
+      color:#fff;
+      text-align:center;
+      font-size:13px;
+      padding:8px 0;
+      letter-spacing:.3px;
+    }
+
+    /* HEADER */
+    header{
+      background:#fbf7f2;
+      border-bottom:1px solid #e6ddd3;
+    }
+
+    .header-inner{
+      max-width:1280px;
+      margin:auto;
+      padding:14px 24px;
+      display:grid;
+      grid-template-columns:1fr auto 1fr;
+      align-items:center;
+    }
+
+    .search{
+      position:relative;
+      max-width:260px;
+    }
+
+    .search input{
+      width:100%;
+      padding:10px 16px;
+      border-radius:24px;
+      border:1px solid #ddd;
+      font-size:13px;
+    }
+
+   .logo{
+      text-align:center;
+      font-family:'Playfair Display',serif;
+      font-weight:600;
+      letter-spacing:3px;
+    }
+
+    .icons{
+      text-align:right;
+      font-size:18px;
+    }
+
+    nav{
+      background:#e7d6c6;
+    }
+
+    nav ul{
+      display:flex;
+      justify-content:center;
+      gap:28px;
+      padding:14px 0;
+      list-style:none;
+      font-size:14px;
+      font-weight:500;
+    }
+
+    /* HERO */
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      height:520px;
+    }
+
+     .hero-left{
+      background:url('https://tse4.mm.bing.net/th/id/OIP.XrSTMKGgU23axbSJABXHhwHaHa?cb=ucfimg2&pid=ImgDet&ucfimg=1&w=161&h=161&c=7&o=7&rm=3/800*800') center/cover;
+      padding:80px;
+      display:flex;
+      align-items:flex-end;
+    }
+
+    .hero-content{
+      max-width:420px;
+      color:#fff;
+    }
+
+    .hero-content h1{
+      font-size:44px;
+      line-height:1.15;
+      margin-bottom:14px;
+    }
+
+    .hero-content h1 i{
+      font-weight:500;
+    }
+
+    .hero-content p{
+      font-size:14px;
+      line-height:1.6;
+      opacity:.9;
+      margin-bottom:22px;
+    }
+
+       .hero-content a{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:12px 22px;
+      background:#fff;
+      color:#000;
+      font-size:13px;
+      border-radius:4px;
+      text-decoration:none;
+    }
+
+    .hero-right{
+      background:url('https://tse1.explicit.bing.net/th/id/OIP.dOLzrYz7GHKqz_OdGKB9DQHaHa?cb=ucfimg2&pid=ImgDet&ucfimg=1&w=161&h=161&c=7&o=7&rm=3') center/cover;
+    }
+
+    /* FEATURES */
+    .features{
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      padding:22px 0;
+      background:#fbf7f2;
+      font-size:13px;
+    }
+
+    /* BESTSELLER */
+    .section{
+      max-width:1280px;
+      margin:auto;
+      padding:70px 24px;
+    }
+
+      .section h2{
+      font-size:36px;
+      margin-bottom:22px;
+    }
+
+    .tabs{
+      display:flex;
+      gap:12px;
+      margin-bottom:50px;
+    }
+
+    .tab{
+      padding:8px 16px;
+      border-radius:20px;
+      border:1px solid #d6c6b6;
+      font-size:13px;
+    }
+
+    .tab.active{
+      background:var(--green);
+      color:#fff;
+      border-color:var(--green);
+    }
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:40px;
+    }
+
+      .product{
+      background:#fff;
+      padding:40px 20px 26px;
+      text-align:center;
+    }
+
+    .product img{
+      width:220px;
+      margin:auto;
+    }
+
+    .product h4{
+      font-size:13px;
+      letter-spacing:1px;
+      margin:24px 0 8px;
+    }
+
+    .price{
+      font-size:14px;
+      font-weight:600;
+    }
+
+    .price del{
+      font-size:12px;
+      color:#999;
+      margin-left:6px;
+    }
+
+    .shop-btn{
+      margin-top:50px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .shop-btn a{
+      background:var(--green);
+      color:#fff;
+      padding:14px 28px;
+      font-size:13px;
+      text-decoration:none;
+      display:inline-flex;
+      gap:8px;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:992px){
+      .hero{grid-template-columns:1fr; height:auto;}
+      .hero-left{padding:40px;}
+      .products{grid-template-columns:1fr 1fr;}
+    }
+
+    @media(max-width:600px){
+      .products{grid-template-columns:1fr;}
+      .features{flex-wrap:wrap;gap:20px;}
+      .hero-content h1{font-size:34px;}
+    }
+
+    
